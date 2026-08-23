@@ -1,0 +1,10 @@
+:root { font-family: Arial, sans-serif; color: #222; background: #f5f5f5; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { padding: 16px 8%; background: #333; color: white; }
+header h1 { margin: 0; font-size: 22px; }
+main { width: 84%; margin: auto; }
+.hero { padding: 45px 0 20px; }
+section { padding: 20px 0; }
+article { width: 280px; background: white; border: 1px solid #ddd; padding: 20px; }
+button { background: #2878d0; color: white; border: 0; padding: 9px 15px; }
